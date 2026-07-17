@@ -1,0 +1,47 @@
+/* ============================================================
+   style.css
+   Small custom styling on top of Bootstrap 5.
+   Bootstrap handles most of the layout; this file only adds a
+   few finishing touches so the project doesn't look too plain.
+   ============================================================ */
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* Center the main content card on the page */
+.page-container {
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Give the table card a soft shadow */
+.card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: none;
+    border-radius: 8px;
+}
+
+/* Center table content and add breathing room */
+.table th,
+.table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Slightly tighter action buttons inside the table */
+.table .btn {
+    margin: 0 2px;
+}
+
+/* Navbar brand emphasis */
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Form card used on Add / Edit pages */
+.form-card {
+    max-width: 500px;
+    margin: 40px auto;
+}
