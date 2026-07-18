@@ -31,10 +31,10 @@ import pymysql.cursors
 # environment variables or a config file instead of being
 # hard-coded here.
 # ------------------------------------------------------------
-DB_HOST = "10.0.2.149"        # Private IP of the MySQL EC2 instance
-DB_PORT = 3306                # Default MySQL port
-DB_USER = "flaskuser"         # MySQL username created in init.sql
-DB_PASSWORD = "Password@123"  # MySQL password created in init.sql
+DB_HOST = "xxxxxxxxx"        # Private IP of the MySQL EC2 instance
+DB_PORT = xxxx                # Default MySQL port
+DB_USER = "xxxxxxx"         # MySQL username created in init.sql
+DB_PASSWORD = "xxxxxxxx@123"  # MySQL password created in init.sql
 DB_NAME = "employee_management"  # Database name
 
 
