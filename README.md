@@ -216,12 +216,13 @@ your Public EC2 instance.
 
 ### Private EC2 (MySQL Database Server)
 
-- **Private IP:** `10.0.2.149`
-- Subnet: Private Subnet (no direct route to the Internet Gateway)
-- Security Group Inbound Rules:
-  - Port `3306` (MySQL) — from the Public Subnet CIDR (or specifically
-    from `10.0.1.254/32`), so only the Flask server can connect
-  - Port `22` (SSH) — only from a bastion host or the Public EC2, for management
+- **Private IP:** `xxxxxxxx
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Xxxxxxxxxxxxxxxxxxxxxxxxxx
+XXXxxxxxxxxxxxxxxxxxxxxxxxxx
+Xxxxxxxxxxxxxxxxxxxxxxxxx
+Xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Xxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ### Application URL
 
